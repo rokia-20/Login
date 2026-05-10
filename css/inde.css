@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(36, 53, 63);
+  }
+  .item{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1) !important;
+
+  }
+  .Title{
+  
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30PX;
+    
+  }
+  
+  h1 {
+    color: rgb(23, 162, 184);
+   
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 48px;
+  }
+  .form-control {
+    color: #fff !important;
+  }
+  
+  .form-control::placeholder {
+    color: #ccc !important;
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24PX;
+  }
+  .form-control:focus{
+    box-shadow: none;
+  }
+P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24PX;
+
+}
+a{
+    text-decoration: none;
+   
+}
+a:hover{
+    text-decoration: underline;
+}
+li a{
+    text-decoration: none !important;
+    color:rgba(255, 255, 255, 0.75) !important;
+}
+.bdy{
+    margin-top:15% !important;
+}
+.navbar a{
+    text-decoration: none;
+}
+nav{
+   
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+      
+      
+}

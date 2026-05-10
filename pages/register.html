@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="./../css/all.min.css">
+  <link rel="stylesheet" href="./../css/bootstrap.min.css">
+  <link rel="stylesheet" href="./../css/inde.css">
+</head>
+<body>
+<div class="parent container my-5 text-center">
+        <div class="item m-auto p-5 w-75">
+          <h1>Smart Login System</h1>
+          <input oninput="validate(this)" id="signinName" class="form-control my-3 bg-transparent" placeholder="Enter your name" type="text" />
+          <div class="alert-danger alert d-none">"Name must be 3–30 characters long and contain only English letters and spaces."</div>
+          <input oninput="validate(this)" id="signinEmail" class="form-control my-3 bg-transparent" placeholder="Enter your email" type="text" />
+          <div class="alert-danger alert d-none">"Please enter a valid email address (e.g., example@email.com)."</div>
+          <input oninput="validate(this)" id="signinPassword" class="form-control my-3 bg-transparent" placeholder="Enter your password" type="password" />
+          <div class="alert-danger alert d-none">"Password must be at least 8 characters long and include at least one lowercase letter, one uppercase letter, one digit, and one special character (e.g., @$!%*?&)."</div>
+          <button onclick="signup()" id="signinbtn" class="btn btn-outline-info w-100 my-3">Sign UP</button>
+          <p id="signupMessage" class="mt-3 "></p>
+          <p class="text-white">Already have an account? <a class="text-white" href="./../index.html">Signin</a></p>
+
+      </div>
+    
+
+<script src="./../js/bootstrap.bundle.min.js"></script>
+  <script src="./../js/index.js"></script>
+  <script src="./../js/register.js"></script>
+</body>
+</html>
